@@ -1,0 +1,14 @@
+{
+  "members": [
+    "Rohan",
+    "angad"
+  ],
+  "expenses": [
+    {
+      "paidBy": "Rohan",
+      "amount": 44.95,
+      "description": "Dinner",
+      "date": "2026-02-20T06:14:02.994Z"
+    }
+  ]
+}
